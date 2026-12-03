@@ -9,12 +9,12 @@
     "imageUrl": "https://raw.githubusercontent.com/AHouseOfBards/Bonfire/main/images/icon.jpg",
     "versions": [
       {
-        "version": "2.1.1.0",
-        "changelog": "**Fixed**\n\n- Videos would not play in Jellyfin Media Player after picking a profile. (#49)\n",
+        "version": "2.1.2.0",
+        "changelog": "**Fixed**\n\n- \"undefined asked for more time\" on the profile screen, and answering it from there failed. (#51)\n\n**Added**\n\n- A profile with a PIN can change it under **Name and avatar**, by entering the current one. (#50)\n- Brazilian Portuguese. (#53)\n",
         "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/AHouseOfBards/Bonfire/releases/download/v2.1.1/Jellyfin.Profiles.zip",
-        "checksum": "90c49d622a79a25539db6c8a24ed7991",
-        "timestamp": "2026-11-20T04:31:01Z"
+        "sourceUrl": "https://github.com/AHouseOfBards/Bonfire/releases/download/v2.1.2/Jellyfin.Profiles.zip",
+        "checksum": "929fae506420c1f95d54e021994c0c61",
+        "timestamp": "2026-12-03T04:48:19Z"
       }
     ]
   }
