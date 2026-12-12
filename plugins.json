@@ -3,5 +3,10 @@
     "name": "Bonfire",
     "guid": "b1462fca-774b-4b13-8d02-e2d4f2bc18b9",
     "manifest": "https://raw.githubusercontent.com/AHouseOfBards/Bonfire/main/manifest.json"
+  },
+  {
+    "name": "Trailhead",
+    "guid": "e88e0913-0a07-4904-bcdc-80f925458cac",
+    "manifest": "https://raw.githubusercontent.com/AHouseOfBards/Trailhead/main/manifest.json"
   }
 ]
