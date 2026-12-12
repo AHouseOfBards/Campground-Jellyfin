@@ -75,6 +75,7 @@ section { padding: 56px 0 8px; display: grid; gap: 18px; }
 .tag { font-size: 13px; font-weight: 600; letter-spacing: 0.4px; padding: 5px 11px; border-radius: 999px; white-space: nowrap; }
 .tag.on { background: rgba(240, 106, 28, 0.16); color: var(--ember-hi); }
 .tag.later { background: rgba(255, 255, 255, 0.06); color: var(--ink-3); }
+.tag.beta { background: transparent; color: var(--ember-hi); box-shadow: inset 0 0 0 1px rgba(240, 106, 28, 0.5); }
 .note { margin: 4px 0 0; color: var(--ink-3); font-size: 15px; }
 
 footer { padding: 56px 0 64px; color: var(--ink-3); font-size: 15px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
@@ -147,10 +148,10 @@ footer { padding: 56px 0 64px; color: var(--ink-3); font-size: 15px; display: fl
         <img src="images/trailhead.png" alt="">
         <div><h3><a href="https://github.com/AHouseOfBards/Trailhead">Trailhead</a></h3>
           <p>Remote access for Jellyfin. One guided setup in the dashboard for a web address, a certificate, the router and Jellyfin's own settings.</p></div>
-        <span class="tag later">Planned</span>
+        <span class="tag beta">Beta</span>
       </div>
     </div>
-    <p class="note">Planned plugins appear in the catalog once they have a stable release. This repository offers stable versions only; Bonfire betas are <a href="https://github.com/AHouseOfBards/Bonfire/blob/main/docs/beta-channel.md">published separately</a>.</p>
+    <p class="note">Planned plugins appear in the catalog once they have a stable release. This repository offers stable versions only. Betas are published separately: <a href="https://github.com/AHouseOfBards/Bonfire/blob/main/docs/beta-channel.md">Bonfire</a> and <a href="https://github.com/AHouseOfBards/Trailhead#installing">Trailhead</a>.</p>
   </section>
 
   <footer>
