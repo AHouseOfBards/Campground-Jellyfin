@@ -9,12 +9,12 @@
     "imageUrl": "https://raw.githubusercontent.com/AHouseOfBards/Bonfire/main/images/icon.jpg",
     "versions": [
       {
-        "version": "2.1.3.0",
-        "changelog": "**Added**\n\n- German. (#54)\n",
+        "version": "2.1.4.0",
+        "changelog": "**Fixed**\n\n- A failed test email said \"Couldn't save it.\" instead of why it failed. (#56)\n",
         "targetAbi": "10.11.0.0",
-        "sourceUrl": "https://github.com/AHouseOfBards/Bonfire/releases/download/v2.1.3/Jellyfin.Profiles.zip",
-        "checksum": "0d843262ecec83bac2d2be233520a088",
-        "timestamp": "2026-12-08T18:22:10Z"
+        "sourceUrl": "https://github.com/AHouseOfBards/Bonfire/releases/download/v2.1.4/Jellyfin.Profiles.zip",
+        "checksum": "cc1063969ef22b2b779ea0387c28c32f",
+        "timestamp": "2026-12-18T08:19:26Z"
       }
     ]
   },
